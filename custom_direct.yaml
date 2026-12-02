@@ -31,3 +31,6 @@ payload:
   - DOMAIN-SUFFIX,test-01-cn.gladns.com,DIRECT
   - DOMAIN-SUFFIX,test-01-cn.gladns.net,DIRECT
   - PROCESS-NAME-WILDCARD,*bittorrent*,DIRECT
+  #マブラブ
+  - DOMAIN,assets.muvluv-girls-garden.com,DIRECT
+  - DOMAIN,api-game.muvluv-girls-garden.com,DIRECT

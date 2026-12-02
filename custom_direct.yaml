@@ -14,7 +14,6 @@ payload:
   # Link to Windows
   - DOMAIN,signalrp2-relayhub-prod-as01-3.service.signalr.net
   - DOMAIN,signalrp2-relayhub-prod-as02-3.service.signalr.net
-  - DOMAIN-SUFFIX,kotobank.jp
   - DOMAIN-SUFFIX,test-01-cn.gladns.com
   - DOMAIN-SUFFIX,test-01-cn.gladns.net
   - DOMAIN-SUFFIX,sharepoint.com
@@ -22,17 +21,17 @@ payload:
   - DOMAIN,blhxstatic.yo-star.com
   - DOMAIN,jp-sdk-api.yostarplat.com
   - DOMAIN,dl.google.com
-  - PROCESS-NAME-WILDCARD,*avp*,DIRECT
-  - PROCESS-NAME,com.tencent.mm,DIRECT
-  - PROCESS-NAME-WILDCARD,*PhoneExperienceHost*,DIRECT
-  - PROCESS-NAME-WILDCARD,*CrossDeviceService*,DIRECT
-  - PROCESS-NAME-WILDCARD,*Weixin*,DIRECT
-  - PROCESS-NAME-WILDCARD,*WeChat*,DIRECT
-  - DOMAIN-SUFFIX,test-01-cn.gladns.com,DIRECT
-  - DOMAIN-SUFFIX,test-01-cn.gladns.net,DIRECT
-  - PROCESS-NAME-WILDCARD,*bittorrent*,DIRECT
-  #マブラブ
-  - DOMAIN,assets.muvluv-girls-garden.com,DIRECT
-  - DOMAIN,api-game.muvluv-girls-garden.com,DIRECT
-  - DOMAIN,assets-eastasia.muvluv-girls-garden.com,DIRECT
-  - DOMAIN,api-game-eastasia.muvluv-girls-garden.com,DIRECT
+  - PROCESS-NAME-WILDCARD,*avp*
+  - PROCESS-NAME,com.tencent.mm
+  - PROCESS-NAME-WILDCARD,*PhoneExperienceHost*
+  - PROCESS-NAME-WILDCARD,*CrossDeviceService*
+  - PROCESS-NAME-WILDCARD,*Weixin*
+  - PROCESS-NAME-WILDCARD,*WeChat*
+  - DOMAIN-SUFFIX,test-01-cn.gladns.com
+  - DOMAIN-SUFFIX,test-01-cn.gladns.net
+  - PROCESS-NAME-WILDCARD,*bittorrent*
+  # マブラブ
+  - DOMAIN,assets.muvluv-girls-garden.com
+  - DOMAIN,api-game.muvluv-girls-garden.com
+  - DOMAIN,assets-eastasia.muvluv-girls-garden.com
+  - DOMAIN,api-game-eastasia.muvluv-girls-garden.com
